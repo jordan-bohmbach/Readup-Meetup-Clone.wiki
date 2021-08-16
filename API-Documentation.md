@@ -9,7 +9,7 @@ GET `/login`
 > Navigates user to the login page and renders a form  
 
 GET `/users/:id`  
-> Navigates user to specific user's page to view any questions they've asked/answered  
+> Navigates user to specific user's page to view any events they've rsvp'd to, venues they've created, or groups they are a part of 
 
 GET `/profile`  
 > Navigates user to their own user page  
