@@ -31,7 +31,7 @@ POST `/questions/:id/comments`
 POST `answers/:id/comments`
 > Submit an comment to a specific answer which will dynamically be added to the comments list
 
-## Reading (DO NOT IMPLEMENT YET)
+## Reading
 GET `/questions/:id/answers`
 > Returns a json of all answers associated with that question
 
