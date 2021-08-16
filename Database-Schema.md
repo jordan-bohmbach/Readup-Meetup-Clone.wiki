@@ -18,7 +18,7 @@
 | address | varchar(255) | unique, not null |
 | city | varchar(255) | not null |
 | state | varchar(255) | not null |
-| zipCode | varchar(255) | not null |
+| zipCode | varchar(5) | not null |
 | lat | decimal | not null |
 | lng | decimal | not null |
 | createdAt | timestamp | not null |
