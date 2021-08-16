@@ -15,7 +15,7 @@
 | ----------- | ----------- | ----------- |
 | id | integer | unique, not null, primary key | 
 | name | varchar(255) | unique, not null |
-| address | varchar(255) | not null |
+| address | varchar(255) | unique, not null |
 | city | varchar(255) | not null |
 | state | varchar(255) | not null |
 | zipCode | varchar(255) | not null |
