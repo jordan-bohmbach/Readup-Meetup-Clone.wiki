@@ -22,14 +22,14 @@ POST `/users/signup`
 POST `/users/login`
 > Submit the user login form to log in and create a session
 
-POST `/questions/:id/answers`
-> Submit an answer to a specific question which will dynamically be added to the answers list
+POST `/venues`
+> Create a new venue
 
-POST `/questions/:id/comments`
-> Submit an comment to a specific question which will dynamically be added to the comments list
+POST `/events`
+> Create a new event
 
-POST `answers/:id/comments`
-> Submit an comment to a specific answer which will dynamically be added to the comments list
+POST `/groups`
+> Create a new group
 
 ## Reading
 GET `/questions/:id/answers`
