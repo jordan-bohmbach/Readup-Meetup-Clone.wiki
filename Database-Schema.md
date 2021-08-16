@@ -1,6 +1,6 @@
 ![Schema Image Not Found](https://imgur.com/a/05jkYsd)
 
-# Users Table
+# users Table
 | column name | data type | details
 | ----------- | ----------- | ----------- |
 | id | integer | unique, not null, primary key | 
@@ -10,7 +10,7 @@
 | Paragraph | Text | Text |
 | Paragraph | Text | Text |
 
-# Venues Table
+# venues Table
 | column name | data type | details
 | ----------- | ----------- | ----------- |
 | id | integer | unique, not null, primary key | 
