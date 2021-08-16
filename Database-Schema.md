@@ -4,8 +4,8 @@
 | column name | data type | details
 | ----------- | ----------- | ----------- |
 | id | integer | unique, not null, primary key | 
-| userName | varchar(255) | not null |
-| email | varchar(255) | not null |
+| userName | varchar(255) | unique, not null |
+| email | varchar(255) | unique, not null |
 | hashedPassword | varchar(255) | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
@@ -14,7 +14,7 @@
 | column name | data type | details
 | ----------- | ----------- | ----------- |
 | id | integer | unique, not null, primary key | 
-| name | varchar(255) | not null |
+| name | varchar(255) | unique, not null |
 | address | varchar(255) | not null |
 | city | varchar(255) | not null |
 | state | varchar(255) | not null |
