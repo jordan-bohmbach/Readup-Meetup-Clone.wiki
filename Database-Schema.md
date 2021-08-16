@@ -1,1 +1,1 @@
-meetup.jpeg
+[Database Schema](https://imgur.com/a/05jkYsd)
